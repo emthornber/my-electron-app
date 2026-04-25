@@ -1,0 +1,15 @@
+{
+  "name": "my-electron-app",
+  "version": "0.1.0",
+  "description": "Target for electron-builder tutorial ",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Mark Thornber",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^41.3.0"
+  }
+}
